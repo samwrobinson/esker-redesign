@@ -1,7 +1,7 @@
 module.exports = {
     "name": "Esker Designs",
     "email": "sam@eskerdesigns.com",
-    "phoneForTel": "828-989-1290-779-4407",
+    "phoneForTel": "828-989-1290",
     "phoneFormatted": "(828) 989-1290",
     "address": {
         "lineOne": "70 Lenord Lane",
