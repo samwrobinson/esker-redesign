@@ -228,7 +228,7 @@ permalink: '/seo-1/'
             <h2 class="cs-title">Pick a time for me to call you</h2>
             <p class="cs-text">I&rsquo;ve got your details. Pick a time that works for you and I&rsquo;ll call you then.</p>
         </div>
-        <iframe class="cs-calendar" src="https://api.leadconnectorhq.com/widget/booking/s2EeT3fn6lqooJHddJYz" allow="payment" scrolling="no" title="Pick a time for Sam to call you" id="s2EeT3fn6lqooJHddJYz_1786992433471"></iframe>
+        <iframe class="cs-calendar" src="https://api.leadconnectorhq.com/widget/booking/cG6FhdwcD4v7GlM1NQKd" allow="payment" scrolling="no" title="Pick a time for Sam to call you" id="cG6FhdwcD4v7GlM1NQKd_1786992433471"></iframe>
         <script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
         <div class="cs-proof cs-proof-booking">
             <figure class="cs-rv">
@@ -810,10 +810,10 @@ permalink: '/seo-1/'
 
     // ---- After booking ----
     // The calendar tells the page when a booking has gone through. Send them to
-    // /seo-1/booked/ from here rather than with a redirect in GoHighLevel: the
-    // same calendar is on /vt-1/, /book-197/ and /booking/, and a redirect set
-    // there would send those visitors to this offer's page too. If the message
-    // never comes, the calendar's own thank-you message stays on screen.
+    // /seo-1/booked/ from here rather than with a redirect in GoHighLevel. This
+    // calendar ("SEO Call with Sam") is only for this offer; /vt-1/, /book-197/
+    // and /booking/ use "Book A Call". If the message never comes, the
+    // calendar's own thank-you message stays on screen.
     (function () {
         var frame = document.querySelector('#seo1-booking .cs-calendar');
         var going = false;
