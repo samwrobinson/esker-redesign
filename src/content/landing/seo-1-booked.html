@@ -1,0 +1,179 @@
+---
+title: 'Your Call Is Booked | Esker Designs'
+description: 'Your call with Sam is booked. Here is what we will go over and what to have ready.'
+preloadImg: ''
+permalink: '/seo-1/booked/'
+# Sam's video. Leave callVideo empty and the page shows no video at all.
+# To add it: put the file in src/assets/videos/ and a still in src/assets/images/seo-1/.
+callVideo: ''
+callVideoPoster: ''
+---
+
+{% extends "layouts/base.html" %}
+
+{# Shown after someone books on /seo-1/ (the script there sends them here).
+   noindex and no sitemap entry come from landing.json. #}
+
+{% block head %}
+<link rel="stylesheet" href="/assets/css/seo-1-landing.css">
+
+<!-- Facebook Pixel Code -->
+<!-- PageView only. Booking is not reported to Meta as an event. -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '3889075514559305');
+    fbq('track', 'PageView');
+</script>
+<noscript>
+    <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=3889075514559305&ev=PageView&noscript=1" alt="" />
+</noscript>
+<!-- End Facebook Pixel Code -->
+{% endblock %}
+
+{% block body %}
+
+<div id="seo1-top">
+
+<section id="fb-hero">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Your call is booked</span>
+            <h1 class="cs-title">I&rsquo;ll Call You at the Time You Picked</h1>
+            <p class="cs-text">It&rsquo;s on my calendar. Look for an email with the date and time.</p>
+        </div>
+    </div>
+</section>
+
+<section id="seo1-booked">
+    <div class="cs-container">
+        {% if callVideo %}
+        <video class="cs-call-video" controls playsinline preload="metadata"{% if callVideoPoster %} poster="{{ callVideoPoster }}"{% endif %}>
+            <source src="{{ callVideo }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        {% endif %}
+        <div class="cs-booked-body">
+            <div class="cs-booked-block">
+                <h2 class="cs-h2">What we&rsquo;ll go over</h2>
+                <ul class="cs-booked-list">
+                    <li>The jobs you want more of and the towns you want to work in</li>
+                    <li>How your business shows up on Google right now</li>
+                    <li>What I&rsquo;d do for you each month for $500, and any questions you have</li>
+                </ul>
+            </div>
+            <div class="cs-booked-block">
+                <h2 class="cs-h2">What to have ready</h2>
+                <ul class="cs-booked-list">
+                    <li>The name on your Google Business Profile, if you have one</li>
+                    <li>Your website address, if you have one</li>
+                </ul>
+            </div>
+            <div class="cs-sam">
+                <img src="/assets/images/seo-1/sam-robinson.webp" alt="Sam Robinson, owner of Esker Designs" width="224" height="224" decoding="async">
+                <p>If you need to change the time, call or text me at <a class="cs-nowrap" href="tel:+18289891290">(828) 989-1290</a>.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<section id="fb-testimonials">
+    <div class="cs-container">
+        <div class="cs-content">
+            <h2 class="cs-title">Hear It From Contractors I Work With</h2>
+        </div>
+        <div class="cs-video-grid">
+                <div class="cs-testimonial-item">
+                    <div class="cs-testimonial-card" onclick="var v=this.querySelector('video');if(v.paused){v.play();this.classList.add('cs-playing')}else{v.pause();this.classList.remove('cs-playing')}">
+                        <video class="cs-testimonial-video" preload="none" playsinline poster="/assets/images/vt1-poster-righteous-chimney-and-masonry.jpg">
+                            <source src="/assets/videos/seo-1-righteous-chimney-and-masonry.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <button class="cs-play-button" aria-label="Play the John testimonial">
+                            <svg class="cs-play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="48" height="48"><path d="M8 5v14l11-7z"/></svg>
+                        </button>
+                    </div>
+                    <div class="cs-info">
+                        <p class="cs-quote">&quot;I would definitely work with him again.&quot;</p>
+                        <span class="cs-name">John, Righteous Chimney and Masonry</span>
+                    </div>
+                </div>
+                <div class="cs-testimonial-item">
+                    <div class="cs-testimonial-card" onclick="var v=this.querySelector('video');if(v.paused){v.play();this.classList.add('cs-playing')}else{v.pause();this.classList.remove('cs-playing')}">
+                        <video class="cs-testimonial-video" preload="none" playsinline poster="/assets/images/vt1-poster-jules-testimonial.jpg">
+                            <source src="/assets/videos/jules-testimonial.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <button class="cs-play-button" aria-label="Play the Jules testimonial">
+                            <svg class="cs-play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="48" height="48"><path d="M8 5v14l11-7z"/></svg>
+                        </button>
+                    </div>
+                    <div class="cs-info">
+                        <p class="cs-quote">&quot;Working with Sam was super easy from start to finish. When he showed me the website I was blown away. I&rsquo;ve definitely noticed more leads since launching the site and a higher closing rate because my clients can trust me right away.&quot;</p>
+                        <span class="cs-name">Jules Butler, Butler Yardcare</span>
+                    </div>
+                </div>
+                <div class="cs-testimonial-item">
+                    <div class="cs-testimonial-card" onclick="var v=this.querySelector('video');if(v.paused){v.play();this.classList.add('cs-playing')}else{v.pause();this.classList.remove('cs-playing')}">
+                        <video class="cs-testimonial-video" preload="none" playsinline poster="/assets/images/vt1-poster-jackson.jpg">
+                            <source src="/assets/videos/jackson.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <button class="cs-play-button" aria-label="Play the Jackson testimonial">
+                            <svg class="cs-play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="48" height="48"><path d="M8 5v14l11-7z"/></svg>
+                        </button>
+                    </div>
+                    <div class="cs-info">
+                        <p class="cs-quote">&quot;I&rsquo;ve worked with Sam for the better part of two years and I have nothing but good things to say.&quot;</p>
+                        <span class="cs-name">Jackson, Peak Painting</span>
+                    </div>
+                </div>
+        </div>
+    </div>
+</section>
+<script>
+    // ---- Testimonials: one plays at a time ----
+    // Without this, tapping a second card starts it over the first and both
+    // talk at once. Also puts the play button back when a clip ends.
+    // The last tap wins: a slow clip that finishes loading after the visitor
+    // has tapped another one must not start and pause the newer one.
+    (function () {
+        var section = document.getElementById('fb-testimonials');
+        var vids = document.querySelectorAll('#fb-testimonials .cs-testimonial-video');
+        var wanted = null;
+        if (!section) return;
+        section.addEventListener('click', function (e) {
+            var card = e.target.closest('.cs-testimonial-card');
+            if (card) wanted = card.querySelector('video');
+        }, true);
+        Array.prototype.forEach.call(vids, function (v) {
+            v.addEventListener('play', function () {
+                if (wanted && v !== wanted) {
+                    v.pause();
+                    v.parentNode.classList.remove('cs-playing');
+                    return;
+                }
+                Array.prototype.forEach.call(vids, function (o) {
+                    if (o !== v && !o.paused) {
+                        o.pause();
+                        o.parentNode.classList.remove('cs-playing');
+                    }
+                });
+            });
+            v.addEventListener('ended', function () {
+                v.parentNode.classList.remove('cs-playing');
+            });
+        });
+    })();
+</script>
+
+{% endblock %}

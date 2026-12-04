@@ -1,0 +1,1358 @@
+/* /seo-1/ landing page ($500/mo SEO offer for contractors).
+   This is the page's only stylesheet. facebook-landing.css is shared with live
+   pages and is NOT loaded here, so everything the page needs is in this file,
+   including hiding the site navigation.
+
+   Every colour is set with an ID selector on purpose: dark.css recolours
+   p/li/h1-h6 under body.dark-mode, and this page has to look the same in both.
+
+   Kept deliberately plain:
+   - One column and one typeface (Inter). The headline sits on a green band, the
+     form card overlaps its bottom edge, and the review sits under the answers.
+   - Orange is the action colour only (submit, the closing button, the bar back
+     to the form, focus). Lime is progress and state only. */
+/* Mobile - 0px */
+@media only screen and (min-width: 0rem) {
+  #cs-navigation {
+    display: none;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  #seo1-top,
+  #fb-testimonials,
+  #seo1-results,
+  #seo1-reviews,
+  #seo1-offer {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  #seo1-top *,
+  #fb-testimonials *,
+  #seo1-results *,
+  #seo1-reviews *,
+  #seo1-offer *,
+  #seo1-top *::before,
+  #fb-testimonials *::before,
+  #seo1-results *::before,
+  #seo1-reviews *::before,
+  #seo1-offer *::before,
+  #seo1-top *::after,
+  #fb-testimonials *::after,
+  #seo1-results *::after,
+  #seo1-reviews *::after,
+  #seo1-offer *::after {
+    box-sizing: border-box;
+  }
+  #seo1-top img,
+  #fb-testimonials img,
+  #seo1-results img,
+  #seo1-reviews img,
+  #seo1-offer img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  #seo1-top a:focus-visible,
+  #fb-testimonials a:focus-visible,
+  #seo1-results a:focus-visible,
+  #seo1-reviews a:focus-visible,
+  #seo1-offer a:focus-visible,
+  #seo1-top button:focus-visible,
+  #fb-testimonials button:focus-visible,
+  #seo1-results button:focus-visible,
+  #seo1-reviews button:focus-visible,
+  #seo1-offer button:focus-visible,
+  #seo1-top input:focus-visible,
+  #fb-testimonials input:focus-visible,
+  #seo1-results input:focus-visible,
+  #seo1-reviews input:focus-visible,
+  #seo1-offer input:focus-visible {
+    outline: 3px solid #f19d16;
+    outline-offset: 2px;
+  }
+  .cs-nowrap {
+    white-space: nowrap;
+  }
+  /* Section headings share one treatment. */
+  #fb-testimonials,
+  #seo1-results,
+  #seo1-reviews,
+  #seo1-offer {
+    padding: 3.5rem 1rem;
+  }
+  #fb-testimonials .cs-container,
+  #seo1-results .cs-container,
+  #seo1-reviews .cs-container,
+  #seo1-offer .cs-container {
+    width: 100%;
+    max-width: 68rem;
+    margin: 0 auto;
+  }
+  #fb-testimonials .cs-content,
+  #seo1-results .cs-content,
+  #seo1-reviews .cs-content,
+  #seo1-offer .cs-content {
+    margin: 0 0 1.75rem;
+    padding: 0;
+    text-align: center;
+  }
+  #fb-testimonials .cs-title,
+  #seo1-results .cs-title,
+  #seo1-reviews .cs-title,
+  #seo1-offer .cs-title {
+    margin: 0 auto;
+    max-width: 22ch;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    color: #18220c;
+  }
+  /*-- -------------------------- -->
+    <---   Hero, form and calendar   -->
+    <--- -------------------------- -*/
+  #seo1-top {
+    position: relative;
+    padding: 0 0 1rem;
+    background: #f4f2e8;
+  }
+  /* The card is pulled up over the bottom of the band. */
+  #fb-hero {
+    padding: 1.125rem 1rem 8rem;
+    background: #243010;
+  }
+  #fb-hero .cs-container {
+    width: 100%;
+  }
+  #fb-hero .cs-content {
+    margin: 0;
+    text-align: center;
+  }
+  #fb-hero .cs-topper {
+    display: block;
+    margin: 0 0 0.375rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #96bf30;
+  }
+  #fb-hero .cs-title {
+    margin: 0 auto;
+    max-width: none;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(1.375rem, 6.5vw, 1.75rem);
+    font-weight: 700;
+    text-wrap: balance;
+    line-height: 1.18;
+    letter-spacing: -0.03em;
+    color: #fff;
+  }
+  #fb-hero .cs-text {
+    margin: 0.5rem auto 0;
+    max-width: 34rem;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    text-wrap: balance;
+    color: #e3e8d6;
+  }
+  /* Sam's photo and a line beside it: on the contact step and at the close. */
+  #seo1-top .cs-sam,
+  #seo1-offer .cs-sam {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+  }
+  #seo1-top .cs-sam img,
+  #seo1-offer .cs-sam img {
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  #seo1-top .cs-sam p,
+  #seo1-offer .cs-sam p {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+  /* ---- The card ---- */
+  #seo1-quiz-modal {
+    display: block;
+  }
+  #seo1-quiz-modal.is-answered {
+    display: none;
+  }
+  #seo1-quiz-modal,
+  #seo1-booking {
+    position: relative;
+    margin-top: -7rem;
+    padding: 0 1rem;
+  }
+  #seo1-quiz-modal .cs-quiz-modal-inner,
+  #seo1-booking .cs-container {
+    width: 100%;
+    max-width: 28rem;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 0.5rem 1.75rem -0.5rem rgba(24, 34, 12, 0.28);
+    overflow: hidden;
+  }
+  #seo1-quiz {
+    padding: 0.875rem 1rem 1rem;
+    color: #18220c;
+    /* Back and the step count on one line, the track under them. */
+    /* The ending for a "No": takes the question's place in the card. */
+  }
+  #seo1-quiz .cs-hp {
+    display: none;
+  }
+  #seo1-quiz .cs-quiz-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0 0 0.75rem;
+  }
+  #seo1-quiz .cs-quiz-face {
+    flex: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  #seo1-quiz .cs-quiz-card-title {
+    margin: 0 0 0.125rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: #18220c;
+  }
+  #seo1-quiz .cs-quiz-card-sub {
+    margin: 0;
+    /* A touch smaller on a 360px phone, so it stays on two lines. */
+    font-size: clamp(0.75rem, 3.47vw, 0.8125rem);
+    line-height: 1.4;
+    color: #54603f;
+  }
+  #seo1-quiz .cs-quiz-top {
+    margin: 0 0 0.75rem;
+  }
+  #seo1-quiz .cs-quiz-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 1.25rem;
+    margin: 0 0 0.375rem;
+  }
+  #seo1-quiz .cs-quiz-back {
+    /* 44px tall to tap, without making the row 44px tall. */
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    margin: -0.75rem 0 -0.75rem -0.5rem;
+    padding: 0 0.5rem;
+    border: 0;
+    background: none;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #18220c;
+    cursor: pointer;
+  }
+  #seo1-quiz .cs-quiz-back[hidden] {
+    display: none;
+  }
+  #seo1-quiz .cs-quiz-pct {
+    margin-left: auto;
+    font-size: 0.8125rem;
+    line-height: 1;
+    color: #54603f;
+  }
+  #seo1-quiz .cs-quiz-progress {
+    height: 0.25rem;
+    border-radius: 99px;
+    background: #e9e7dc;
+    overflow: hidden;
+  }
+  #seo1-quiz .cs-quiz-bar {
+    width: 20%;
+    height: 100%;
+    border-radius: 99px;
+    background: #96bf30;
+    transition: width 0.3s ease;
+  }
+  #seo1-quiz .cs-quiz-step {
+    display: none;
+  }
+  #seo1-quiz .cs-quiz-step.is-active {
+    display: block;
+    animation: seo1-step 0.2s ease-out;
+  }
+  #seo1-quiz .cs-quiz-q {
+    /* Two lines reserved, so the answers sit at the same height on the
+               one-line and two-line questions. */
+    display: flex;
+    align-items: flex-end;
+    min-height: 2.7em;
+    margin: 0 0 0.625rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-wrap: balance;
+    color: #18220c;
+  }
+  #seo1-quiz .cs-quiz-step[data-step="5"] .cs-quiz-q {
+    min-height: 0;
+    margin-bottom: 0.375rem;
+  }
+  #seo1-quiz .cs-quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+  #seo1-quiz .cs-quiz-options-3 .cs-quiz-opt:last-child {
+    grid-column: 1 / -1;
+  }
+  #seo1-quiz .cs-quiz-opt {
+    min-height: 3rem;
+    margin: 0;
+    padding: 0.5rem 0.375rem;
+    border: 1px solid #8b9279;
+    border-radius: 0.5rem;
+    background: #fff;
+    font-family: 'Inter', system-ui, sans-serif;
+    /* "Less than 1 year" on one line at 360px. */
+    font-size: clamp(0.9375rem, 4.27vw, 1rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #18220c;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
+  }
+  #seo1-quiz .cs-quiz-opt:active {
+    transform: scale(0.98);
+  }
+  #seo1-quiz .cs-quiz-opt.is-selected,
+  #seo1-quiz .cs-quiz-opt:active {
+    border-color: #18220c;
+    background: #96bf30;
+  }
+  #seo1-quiz.is-ended .cs-quiz-head,
+  #seo1-quiz.is-ended .cs-quiz-pct,
+  #seo1-quiz.is-ended .cs-quiz-progress,
+  #seo1-quiz.is-ended .cs-proof {
+    display: none;
+  }
+  #seo1-quiz .cs-quiz-end {
+    display: none;
+  }
+  #seo1-quiz .cs-quiz-end.is-active {
+    display: block;
+    animation: seo1-step 0.2s ease-out;
+  }
+  #seo1-quiz .cs-quiz-end .cs-quiz-q {
+    min-height: 0;
+    margin-bottom: 0.5rem;
+    outline: none;
+  }
+  #seo1-quiz .cs-quiz-end-text {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: #54603f;
+  }
+  #seo1-quiz .cs-quiz-end-links {
+    margin: 0.875rem 0;
+    padding: 0;
+    list-style: none;
+  }
+  #seo1-quiz .cs-quiz-end-links li {
+    margin: 0 0 0.5rem;
+  }
+  #seo1-quiz .cs-quiz-end-links a {
+    display: flex;
+    align-items: center;
+    min-height: 3rem;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid #8b9279;
+    border-radius: 0.5rem;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-decoration: none;
+    color: #18220c;
+  }
+  #seo1-quiz .cs-sam {
+    margin: 0 0 0.625rem;
+  }
+  #seo1-quiz .cs-sam p {
+    font-size: 0.8125rem;
+    color: #54603f;
+  }
+  #seo1-quiz .cs-quiz-input {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    margin: 0 0 0.5rem;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid #8b9279;
+    border-radius: 0.5rem;
+    background: #fff;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.3;
+    color: #18220c;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  #seo1-quiz .cs-quiz-input::placeholder {
+    color: #5f6a4d;
+    opacity: 1;
+  }
+  #seo1-quiz .cs-quiz-input:focus {
+    border-color: #18220c;
+  }
+  #seo1-quiz .cs-quiz-continue {
+    display: block;
+    width: 100%;
+    min-height: 3.25rem;
+    margin: 0.25rem 0 0;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #f19d16;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: #18220c;
+    cursor: pointer;
+    transition: filter 0.15s;
+  }
+  #seo1-quiz .cs-quiz-continue:active {
+    filter: brightness(0.93);
+  }
+  /* ---- Google review: one component, used under every question, under the
+       calendar and in the reviews section. A header in the page's own type,
+       then the screenshot of Google's stars and words. ---- */
+  #seo1-top .cs-rv,
+  #seo1-reviews .cs-rv {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+  }
+  #seo1-top .cs-rv-head,
+  #seo1-reviews .cs-rv-head {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin: 0 0 0.625rem;
+  }
+  #seo1-top .cs-rv-avatar,
+  #seo1-reviews .cs-rv-avatar {
+    flex: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    /* Some are logos on white or black. */
+    box-shadow: 0 0 0 1px rgba(24, 34, 12, 0.16);
+  }
+  #seo1-top .cs-rv-id,
+  #seo1-reviews .cs-rv-id {
+    display: block;
+    min-width: 0;
+  }
+  #seo1-top .cs-rv-name,
+  #seo1-reviews .cs-rv-name {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #18220c;
+  }
+  #seo1-top .cs-rv-biz,
+  #seo1-reviews .cs-rv-biz {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.35;
+    color: #54603f;
+  }
+  /* Every screenshot is 760px wide with 24px of white baked in at each side.
+       Shown at 380px at most (half size), and pulled left by that margin so the
+       stars and words line up with the avatar above them. */
+  #seo1-top .cs-rv-text,
+  #seo1-reviews .cs-rv-text {
+    width: min(106.74%, 380px);
+    max-width: none;
+    margin-left: max(-3.37%, -12px);
+  }
+  #seo1-top .cs-rv-src,
+  #seo1-reviews .cs-rv-src {
+    margin: auto 0 0;
+    padding-top: 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: #54603f;
+  }
+  /* ---- Proof slot under the answers ---- */
+  #seo1-top .cs-proof {
+    margin: 1rem -1rem -1rem;
+    padding: 0.875rem 1rem 1rem;
+    border-top: 1px solid #dedbcb;
+    background: #fff;
+  }
+  #seo1-top .cs-proof-item {
+    display: none;
+  }
+  #seo1-top .cs-proof-item.is-active {
+    display: block;
+    animation: seo1-proof 0.35s ease-out;
+  }
+  /* ---- Calendar: takes the card's place ---- */
+  #seo1-booking {
+    display: none;
+    scroll-margin-top: 0.75rem;
+  }
+  #seo1-booking.is-revealed {
+    display: block;
+  }
+  #seo1-booking .cs-content {
+    margin: 0;
+    padding: 1rem 1rem 0.75rem;
+    text-align: left;
+  }
+  #seo1-booking .cs-title {
+    margin: 0 0 0.375rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    color: #18220c;
+  }
+  #seo1-booking .cs-text {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.45;
+    color: #54603f;
+  }
+  #seo1-booking .cs-calendar {
+    display: block;
+    width: 100%;
+    min-height: 41rem;
+    border: 0;
+    background: #fff;
+  }
+  #seo1-top #seo1-booking .cs-proof-booking {
+    margin: 0;
+  }
+  /* ---- /seo-1/booked/: the card on the page after booking ---- */
+  #seo1-booked {
+    position: relative;
+    margin-top: -7rem;
+    padding: 0 1rem;
+  }
+  #seo1-booked .cs-container {
+    width: 100%;
+    max-width: 28rem;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    background: #fff;
+    box-shadow: 0 0.5rem 1.75rem -0.5rem rgba(24, 34, 12, 0.28);
+    overflow: hidden;
+  }
+  #seo1-booked .cs-call-video {
+    display: block;
+    width: 100%;
+    max-height: 80vh;
+    background: #1b250c;
+  }
+  #seo1-booked .cs-booked-body {
+    padding: 1.25rem 1.125rem;
+  }
+  #seo1-booked .cs-booked-block {
+    margin: 0 0 1.5rem;
+  }
+  #seo1-booked .cs-h2 {
+    margin: 0 0 0.625rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: #18220c;
+  }
+  #seo1-booked .cs-booked-list {
+    margin: 0;
+    padding: 0 0 0 1.125rem;
+    list-style: disc;
+  }
+  #seo1-booked .cs-booked-list li {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    list-style: disc;
+    color: #18220c;
+  }
+  #seo1-booked .cs-booked-list li::marker {
+    color: #96bf30;
+  }
+  #seo1-booked .cs-booked-list li:last-child {
+    margin: 0;
+  }
+  #seo1-booked .cs-sam {
+    gap: 0.875rem;
+    padding: 1.125rem 0 0;
+    border-top: 1px solid #dedbcb;
+  }
+  #seo1-booked .cs-sam img {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  #seo1-booked .cs-sam p {
+    color: #54603f;
+  }
+  #seo1-booked .cs-sam a {
+    font-weight: 700;
+    color: #18220c;
+  }
+  /*-- -------------------------- -->
+    <---     Video testimonials      -->
+    <--- -------------------------- -*/
+  #fb-testimonials {
+    background: #f4f2e8;
+    padding-right: 0;
+    /* A row to swipe on a phone: three 4:5 clips stacked is three screens. */
+    /* The clips are 9:16, 16:9 and 4:3. One 4:5 box, cover-cropped, a little
+           high because faces sit above the middle of the frame. */
+  }
+  #fb-testimonials .cs-content {
+    padding-right: 1rem;
+  }
+  #fb-testimonials .cs-video-grid {
+    display: flex;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0 1rem 0 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  #fb-testimonials .cs-video-grid::-webkit-scrollbar {
+    display: none;
+  }
+  #fb-testimonials .cs-testimonial-item {
+    flex: 0 0 74%;
+    max-width: 19rem;
+    scroll-snap-align: start;
+  }
+  #fb-testimonials .cs-testimonial-card {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    width: 100%;
+    border-radius: 0.5rem;
+    background: #1b250c;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  #fb-testimonials .cs-testimonial-card.cs-playing .cs-play-button {
+    display: none;
+  }
+  #fb-testimonials .cs-testimonial-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+  #fb-testimonials .cs-play-button {
+    position: absolute;
+    left: 0.75rem;
+    bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #96bf30;
+    color: #18220c;
+    /* The card takes the tap, so the video toggles from anywhere on it. */
+    pointer-events: none;
+  }
+  #fb-testimonials .cs-play-icon {
+    width: 1.625rem;
+    height: 1.625rem;
+  }
+  #fb-testimonials .cs-info {
+    padding: 0.75rem 0 0;
+    text-align: left;
+  }
+  #fb-testimonials .cs-quote {
+    margin: 0 0 0.5rem;
+    font-size: 0.9375rem;
+    font-style: normal;
+    line-height: 1.5;
+    color: #18220c;
+  }
+  #fb-testimonials .cs-name {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #54603f;
+  }
+  /*-- -------------------------- -->
+    <---       Client results        -->
+    <--- -------------------------- -*/
+  #seo1-results {
+    background: #fff;
+    /* Who it is, quietly, then the result as the one thing to read. */
+    /* The map is light, so it needs an edge on white. */
+  }
+  #seo1-results .cs-result + .cs-result {
+    margin-top: 2.25rem;
+    padding-top: 2.25rem;
+    border-top: 1px solid #dedbcb;
+  }
+  #seo1-results .cs-h3 {
+    margin: 0 0 0.375rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #54603f;
+  }
+  #seo1-results .cs-stat {
+    margin: 0;
+    max-width: 26rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    color: #18220c;
+  }
+  #seo1-results .cs-evidence {
+    margin: 1rem 0 0;
+  }
+  #seo1-results .cs-shots {
+    display: grid;
+    gap: 0.5rem;
+  }
+  #seo1-results .cs-shots img {
+    width: 100%;
+    border-radius: 0.375rem;
+    background: #fff;
+  }
+  #seo1-results .cs-evidence-map .cs-shots img {
+    box-shadow: 0 0 0 1px #dedbcb;
+  }
+  #seo1-results .cs-caption {
+    margin: 0.625rem 0 0;
+    max-width: 30rem;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: #54603f;
+  }
+  /*-- -------------------------- -->
+    <---       Google reviews        -->
+    <--- -------------------------- -*/
+  #seo1-reviews {
+    background: #f4f2e8;
+  }
+  #seo1-reviews .cs-review-group {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #seo1-reviews .cs-review {
+    margin: 0;
+    padding: 1rem 1rem 0.875rem;
+    border-radius: 0.75rem;
+    background: #fff;
+  }
+  #seo1-reviews .cs-rv {
+    height: 100%;
+  }
+  #seo1-reviews .cs-more {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    margin: 0.75rem 0 0;
+    padding: 0.5rem 1rem;
+    border: 1px solid #8b9279;
+    border-radius: 0.5rem;
+    background: none;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #18220c;
+    cursor: pointer;
+  }
+  #seo1-reviews .cs-more[hidden] {
+    display: none;
+  }
+  /*-- -------------------------- -->
+    <---        What you get         -->
+    <--- -------------------------- -*/
+  #seo1-offer {
+    background: #243010;
+  }
+  #seo1-offer .cs-title {
+    color: #fff;
+  }
+  #seo1-offer .cs-card-group {
+    display: grid;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #seo1-offer .cs-item {
+    margin: 0;
+    padding: 0;
+  }
+  #seo1-offer .cs-h3 {
+    margin: 0 0 0.375rem;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-wrap: balance;
+    color: #fff;
+  }
+  #seo1-offer .cs-item-text {
+    margin: 0;
+    max-width: 34rem;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: #e3e8d6;
+  }
+  #seo1-offer .cs-close {
+    margin: 2rem 0 0;
+    padding: 2rem 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  #seo1-offer .cs-sam {
+    align-items: flex-start;
+    gap: 0.875rem;
+    margin: 0 0 1.5rem;
+  }
+  #seo1-offer .cs-sam img {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  #seo1-offer .cs-sam .cs-text {
+    max-width: 32rem;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: #e3e8d6;
+  }
+  #seo1-offer .cs-button-solid {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    min-height: 3.25rem;
+    margin: 0;
+    padding: 0.875rem 1.5rem;
+    border-radius: 0.5rem;
+    background: #f19d16;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    text-transform: none;
+    color: #18220c;
+  }
+  #seo1-offer .cs-button-solid::before {
+    display: none;
+  }
+  #seo1-offer .cs-button-solid:hover {
+    color: #18220c;
+    filter: brightness(1.06);
+  }
+  /* Slim bar on phones, shown by the script once the form is off screen. */
+  #seo1-sticky {
+    position: fixed;
+    z-index: 50;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    background: #f19d16;
+    box-shadow: 0 0.5rem 1.25rem -0.25rem rgba(0, 0, 0, 0.45);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    color: #18220c;
+    animation: seo1-proof 0.25s ease-out;
+  }
+  #seo1-sticky[hidden] {
+    display: none;
+  }
+  @keyframes seo1-step {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes seo1-proof {
+    from {
+      opacity: 0;
+      transform: translateY(0.625rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  /* Footer: no way off this page except the buttons back to the form. */
+  #cs-footer-842 .cs-container > .cs-ul-wrapper:nth-of-type(2),
+  #cs-footer-842 .cs-container > .cs-ul-wrapper:nth-of-type(3),
+  #cs-footer-842 .cs-preferred-btn {
+    display: none;
+  }
+  #cs-footer-842 .cs-logo-group .cs-logo,
+  #cs-footer-842 .cs-credit-link,
+  #cs-footer-842 .cs-container > .cs-ul-wrapper:nth-of-type(4) .cs-li:nth-child(1) .cs-link,
+  #cs-footer-842 .cs-container > .cs-ul-wrapper:nth-of-type(4) .cs-li:nth-child(4) .cs-link {
+    pointer-events: none;
+    cursor: default;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  #seo1-quiz .cs-quiz-step.is-active,
+  #seo1-quiz .cs-quiz-end.is-active,
+  #seo1-top .cs-proof-item.is-active,
+  #seo1-sticky {
+    animation: none;
+  }
+  #seo1-quiz .cs-quiz-bar,
+  #seo1-quiz .cs-quiz-opt {
+    transition: none;
+  }
+}
+/* Hover only where there is a real pointer, so a tapped answer does not stay lit. */
+@media (hover: hover) {
+  #seo1-quiz .cs-quiz-opt:hover {
+    border-color: #18220c;
+    background: #eef5d9;
+  }
+  #seo1-quiz .cs-quiz-opt.is-selected:hover {
+    background: #96bf30;
+  }
+  #seo1-quiz .cs-quiz-continue:hover {
+    filter: brightness(1.06);
+  }
+  #seo1-quiz .cs-quiz-back:hover {
+    text-decoration: underline;
+  }
+  #seo1-quiz .cs-quiz-end-links a:hover {
+    border-color: #18220c;
+    background: #eef5d9;
+  }
+  #seo1-reviews .cs-more:hover {
+    border-color: #18220c;
+  }
+}
+/* Larger phones: a little more air once there is height to spare. */
+@media only screen and (min-width: 23.4375rem) and (min-height: 43.75rem) {
+  #fb-hero {
+    padding: 1.5rem 1rem 8.25rem;
+  }
+  #seo1-quiz {
+    padding: 1.125rem 1.125rem 1.125rem;
+  }
+  #seo1-top .cs-proof {
+    margin: 1.125rem -1.125rem -1.125rem;
+    padding: 1rem 1.125rem 1.125rem;
+  }
+  #seo1-quiz .cs-quiz-head {
+    margin-bottom: 0.875rem;
+  }
+  #seo1-quiz .cs-quiz-top {
+    margin-bottom: 1rem;
+  }
+}
+/* Phones: hold back the reviews after the third until the button is tapped. */
+@media only screen and (max-width: 47.99rem) {
+  #seo1-reviews .cs-review-group.is-collapsed .cs-review:nth-child(n+4) {
+    display: none;
+  }
+}
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+  #seo1-sticky {
+    display: none;
+  }
+  #seo1-top {
+    padding: 0 0 1rem;
+  }
+  #fb-hero {
+    padding: 3.5rem 2rem 13.5rem;
+  }
+  #fb-hero .cs-content {
+    max-width: 60rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+  #fb-hero .cs-topper {
+    margin-bottom: 0.875rem;
+    font-size: 1.0625rem;
+  }
+  #fb-hero .cs-title {
+    font-size: 2.5rem;
+    line-height: 1.12;
+  }
+  #fb-hero .cs-text {
+    margin: 1rem auto 0;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+  #seo1-quiz-modal,
+  #seo1-booking {
+    margin-top: -11rem;
+    padding: 0 2rem;
+  }
+  #seo1-quiz-modal .cs-quiz-modal-inner,
+  #seo1-booking .cs-container {
+    max-width: 40rem;
+  }
+  /* Who said it on the left, what they said on the right. */
+  #seo1-top .cs-rv {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 22.25rem;
+    column-gap: 1.5rem;
+    grid-template-rows: auto 1fr;
+  }
+  #seo1-top .cs-rv-head {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+  }
+  #seo1-top .cs-rv-avatar {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  #seo1-top .cs-rv-text {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  #seo1-top .cs-rv-src {
+    margin: 0;
+  }
+  #seo1-top .cs-rv-biz {
+    text-wrap: balance;
+  }
+  #seo1-quiz {
+    padding: 2rem 2rem 1.75rem;
+  }
+  #seo1-quiz .cs-quiz-face {
+    width: 4rem;
+    height: 4rem;
+  }
+  #seo1-quiz .cs-quiz-head {
+    margin-bottom: 1.25rem;
+  }
+  #seo1-quiz .cs-quiz-card-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+  }
+  #seo1-quiz .cs-quiz-card-sub {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  #seo1-quiz .cs-quiz-top {
+    margin-bottom: 1.25rem;
+  }
+  #seo1-quiz .cs-quiz-q {
+    min-height: 0;
+    font-size: 1.375rem;
+    margin-bottom: 1rem;
+  }
+  #seo1-quiz .cs-quiz-opt {
+    min-height: 3.5rem;
+  }
+  #seo1-top .cs-proof {
+    margin: 1.75rem -2rem -1.75rem;
+    padding: 1.5rem 2rem 1.5rem;
+  }
+  #seo1-quiz .cs-quiz-end-text {
+    font-size: 1rem;
+  }
+  #seo1-booked {
+    margin-top: -11rem;
+    padding: 0 2rem;
+  }
+  #seo1-booked .cs-container {
+    max-width: 40rem;
+  }
+  #seo1-booked .cs-booked-body {
+    padding: 2rem;
+  }
+  #seo1-booked .cs-h2 {
+    font-size: 1.375rem;
+  }
+  #seo1-booked .cs-sam {
+    padding-top: 1.5rem;
+  }
+  #seo1-booked .cs-sam p {
+    font-size: 1rem;
+  }
+  #seo1-booking .cs-content {
+    padding: 1.75rem 1.75rem 1rem;
+  }
+  #seo1-booking .cs-title {
+    font-size: 1.5rem;
+  }
+  #fb-testimonials,
+  #seo1-results,
+  #seo1-reviews,
+  #seo1-offer {
+    padding: 5rem 2rem;
+  }
+  #fb-testimonials .cs-content,
+  #seo1-results .cs-content,
+  #seo1-reviews .cs-content,
+  #seo1-offer .cs-content {
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  #fb-testimonials .cs-title,
+  #seo1-results .cs-title,
+  #seo1-reviews .cs-title,
+  #seo1-offer .cs-title {
+    max-width: none;
+    font-size: 2rem;
+  }
+  #fb-testimonials .cs-content {
+    padding-right: 0;
+  }
+  #fb-testimonials .cs-video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding: 0;
+    overflow: visible;
+  }
+  #fb-testimonials .cs-testimonial-item {
+    max-width: none;
+  }
+  #fb-testimonials .cs-info {
+    padding-top: 1rem;
+  }
+  #seo1-results .cs-result + .cs-result {
+    margin-top: 3rem;
+    padding-top: 3rem;
+  }
+  #seo1-results .cs-h3 {
+    font-size: 0.9375rem;
+    margin-bottom: 0.5rem;
+  }
+  #seo1-results .cs-stat {
+    font-size: 1.5rem;
+    max-width: 30rem;
+  }
+  #seo1-results .cs-evidence {
+    margin-top: 1.5rem;
+    max-width: 37rem;
+  }
+  #seo1-results .cs-shots {
+    gap: 0.75rem;
+  }
+  #seo1-results .cs-evidence-map .cs-shots {
+    max-width: 26rem;
+  }
+  #seo1-results .cs-caption {
+    font-size: 0.875rem;
+  }
+  /* Two columns that end level. The grid has twenty fine rows with no gap
+       between them; each card spans a share of them close to its own height
+       and stretches to fill it, so both columns finish on the same line. The
+       space between cards is the card's own bottom margin. */
+  #seo1-reviews {
+    /* Marshall */
+    /* New England Glow */
+    /* John Gamble */
+    /* National Standby */
+    /* Erik Hausler */
+    /* Jules Butler */
+    /* Vermont Shade and Blind */
+  }
+  #seo1-reviews .cs-review-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1rem;
+    margin-bottom: -1rem;
+  }
+  #seo1-reviews .cs-review {
+    margin-bottom: 1rem;
+    padding: 1.25rem 1.25rem 1rem;
+  }
+  #seo1-reviews .cs-review:nth-child(1) {
+    grid-area: 1 / 1 / 9 / 2;
+  }
+  #seo1-reviews .cs-review:nth-child(3) {
+    grid-area: 9 / 1 / 16 / 2;
+  }
+  #seo1-reviews .cs-review:nth-child(2) {
+    grid-area: 16 / 1 / 21 / 2;
+  }
+  #seo1-reviews .cs-review:nth-child(5) {
+    grid-area: 1 / 2 / 7 / 3;
+  }
+  #seo1-reviews .cs-review:nth-child(4) {
+    grid-area: 7 / 2 / 12 / 3;
+  }
+  #seo1-reviews .cs-review:nth-child(6) {
+    grid-area: 12 / 2 / 17 / 3;
+  }
+  #seo1-reviews .cs-review:nth-child(7) {
+    grid-area: 17 / 2 / 21 / 3;
+  }
+  #seo1-reviews .cs-more {
+    display: none;
+  }
+  #seo1-offer .cs-card-group {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  #seo1-offer .cs-h3 {
+    font-size: 1.1875rem;
+    margin-bottom: 0.625rem;
+  }
+  #seo1-offer .cs-item-text {
+    font-size: 1rem;
+  }
+  #seo1-offer .cs-close {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+  }
+  #seo1-offer .cs-sam {
+    margin: 0;
+    align-items: center;
+  }
+  #seo1-offer .cs-sam .cs-text {
+    font-size: 1rem;
+  }
+  #seo1-offer .cs-button-solid {
+    flex: none;
+    width: auto;
+    min-width: 16rem;
+  }
+}
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+  #fb-hero .cs-title {
+    font-size: 3.25rem;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+  }
+  #fb-hero .cs-text {
+    margin-top: 1.25rem;
+    max-width: 38rem;
+    font-size: 1.1875rem;
+  }
+  #fb-testimonials,
+  #seo1-results,
+  #seo1-reviews,
+  #seo1-offer {
+    padding: 6rem 2rem;
+  }
+  #fb-testimonials .cs-title,
+  #seo1-results .cs-title,
+  #seo1-reviews .cs-title,
+  #seo1-offer .cs-title {
+    font-size: 2.5rem;
+  }
+  /* The statement on the left, the screenshot as evidence on the right. */
+  #seo1-results .cs-result {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 4.5rem;
+    align-items: start;
+  }
+  #seo1-results .cs-evidence {
+    margin: 0;
+    max-width: none;
+  }
+}
+/* Wide - 1200px: three review columns that end level, on the same twenty rows. */
+@media only screen and (min-width: 75rem) {
+  #seo1-reviews {
+    /* Marshall */
+    /* Jules Butler */
+    /* New England Glow */
+    /* National Standby */
+    /* John Gamble */
+    /* Erik Hausler */
+    /* Vermont Shade and Blind */
+  }
+  #seo1-reviews .cs-review-group {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #seo1-reviews .cs-review {
+    padding: 1.125rem 1.125rem 1rem;
+  }
+  #seo1-reviews .cs-review:nth-child(1) {
+    grid-area: 1 / 1 / 13 / 2;
+  }
+  #seo1-reviews .cs-review:nth-child(6) {
+    grid-area: 13 / 1 / 21 / 2;
+  }
+  #seo1-reviews .cs-review:nth-child(3) {
+    grid-area: 1 / 2 / 12 / 3;
+  }
+  #seo1-reviews .cs-review:nth-child(5) {
+    grid-area: 12 / 2 / 21 / 3;
+  }
+  #seo1-reviews .cs-review:nth-child(2) {
+    grid-area: 1 / 3 / 8 / 4;
+  }
+  #seo1-reviews .cs-review:nth-child(4) {
+    grid-area: 8 / 3 / 15 / 4;
+  }
+  #seo1-reviews .cs-review:nth-child(7) {
+    grid-area: 15 / 3 / 21 / 4;
+  }
+}
