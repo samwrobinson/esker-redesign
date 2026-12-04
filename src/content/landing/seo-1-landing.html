@@ -822,7 +822,10 @@ permalink: '/seo-1/'
             if (going || e.source !== frame.contentWindow) return;
             if (!Array.isArray(e.data) || e.data[0] !== 'msgsndr-booking-complete') return;
             going = true;
-            // Give the calendar a moment to finish its own requests.
+            // Tell Meta a call was booked. It fires here, not on /seo-1/booked/,
+            // so refreshing or visiting that page never counts as a booking.
+            if (typeof fbq === 'function') { try { fbq('track', 'Schedule'); } catch (err) {} }
+            // Give the calendar (and the pixel) a moment to finish their requests.
             setTimeout(function () { location.assign('/seo-1/booked/'); }, 1000);
         });
     })();
