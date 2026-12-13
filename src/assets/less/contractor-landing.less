@@ -286,6 +286,13 @@
             }
         }
 
+        /* 4:5 keeps the face and captions of a vertical clip in view */
+        .cs-grid-tall .cs-video-wrapper {
+            aspect-ratio: 4 / 5;
+
+            video { object-position: center 30%; }
+        }
+
         .cs-button-solid {
             margin-top: clamp(2rem, 4vw, 3rem);
         }
@@ -303,6 +310,10 @@
 @media only screen and (min-width: 64rem) {
     #video-testimonials .cs-card-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    #video-testimonials .cs-card-grid.cs-grid-4 {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 

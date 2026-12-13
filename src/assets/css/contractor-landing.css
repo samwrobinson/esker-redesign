@@ -215,6 +215,9 @@
 <--- -------------------------- -*/
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
+  #video-testimonials {
+    /* 4:5 keeps the face and captions of a vertical clip in view */
+  }
   #video-testimonials .cs-card-grid {
     list-style: none;
     width: 100%;
@@ -238,6 +241,12 @@
   #video-testimonials .cs-card-grid .cs-info {
     width: 100%;
   }
+  #video-testimonials .cs-grid-tall .cs-video-wrapper {
+    aspect-ratio: 4 / 5;
+  }
+  #video-testimonials .cs-grid-tall .cs-video-wrapper video {
+    object-position: center 30%;
+  }
   #video-testimonials .cs-button-solid {
     margin-top: clamp(2rem, 4vw, 3rem);
   }
@@ -252,6 +261,9 @@
 @media only screen and (min-width: 64rem) {
   #video-testimonials .cs-card-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+  #video-testimonials .cs-card-grid.cs-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 /*-- -------------------------- -->
